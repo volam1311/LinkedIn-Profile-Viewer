@@ -1,1 +1,1 @@
-# LinkedIn Profile Viewer
+# Profile LinkedIn Viewer
