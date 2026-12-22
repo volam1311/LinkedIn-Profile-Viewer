@@ -1,0 +1,177 @@
+[
+  {
+    "id": "ACoAAFIXTURE0001",
+    "publicIdentifier": "Avery-Quill",
+    "linkedinUrl": "https://www.linkedin.com/in/avery-quill",
+    "firstName": "Avery",
+    "lastName": "Quill",
+    "pronoun": null,
+    "emails": ["avery@example.com"],
+    "headline": "Platform Engineer at Example Robotics",
+    "openToWork": false,
+    "hiring": false,
+    "premium": false,
+    "influencer": false,
+    "memorialized": false,
+    "creator": false,
+    "location": {
+      "linkedinText": "Exampleville, Northland",
+      "countryCode": "XX",
+      "parsed": {
+        "text": "Exampleville, Northland",
+        "countryCode": "XX",
+        "regionCode": null,
+        "country": "Northland",
+        "countryFull": "Northland"
+      }
+    },
+    "objectUrn": "000000001",
+    "registeredAt": "2015-01-01T00:00:00.000Z",
+    "topSkills": ["Should Not Be Used"],
+    "connectionsCount": 100,
+    "followerCount": 120,
+    "verified": false,
+    "about": "I build reliable internal platforms.",
+    "industry": { "id": 1, "name": "Software Development" },
+    "currentPosition": [
+      {
+        "position": "Platform Engineer",
+        "companyName": "Example Robotics",
+        "positionId": "p-1"
+      }
+    ],
+    "profileTopEducation": [],
+    "profileActions": [],
+    "profilePicture": {
+      "url": "https://media.example.com/avery-full.jpg",
+      "sizes": [{ "url": "https://media.example.com/avery-100.jpg", "width": 100, "height": 100 }]
+    },
+    "coverPicture": null,
+    "photo": "https://media.example.com/avery.jpg",
+    "profileLocales": [{ "country": "US", "language": "en" }],
+    "primaryLocale": { "country": "US", "language": "en" },
+    "multiLocaleHeadline": [],
+    "services": null,
+    "experience": [
+      {
+        "position": "Platform Engineer",
+        "location": "Exampleville, Northland",
+        "employmentType": "Full-time",
+        "workplaceType": "Hybrid",
+        "companyName": "Example Robotics",
+        "companyUniversalName": "example-robotics",
+        "companyLinkedinUrl": "https://www.linkedin.com/company/example-robotics/",
+        "companyId": "1001",
+        "duration": "1 yr 3 mos",
+        "description": "Runs the deployment platform.",
+        "skills": null,
+        "positionId": "p-1",
+        "startDate": { "month": "Oct", "year": 2025, "text": "Oct 2025" },
+        "endDate": { "text": "Present" },
+        "companyLogo": null,
+        "geoId": "1"
+      },
+      {
+        "position": "Software Engineer",
+        "location": "Exampleville, Northland",
+        "employmentType": "Full-time",
+        "workplaceType": "On-site",
+        "companyName": "Example Robotics",
+        "companyUniversalName": "example-robotics",
+        "companyLinkedinUrl": "https://www.linkedin.com/company/example-robotics/",
+        "companyId": "1001",
+        "duration": "2 yrs",
+        "description": "Built telemetry services.",
+        "skills": null,
+        "positionId": "p-2",
+        "startDate": { "month": "Oct", "year": 2023, "text": "Oct 2023" },
+        "endDate": { "month": "Sep", "year": 2025, "text": "Sep 2025" },
+        "companyLogo": null,
+        "geoId": "1"
+      },
+      {
+        "position": "Intern",
+        "location": "Sampletown",
+        "employmentType": "Internship",
+        "workplaceType": "On-site",
+        "companyName": "Sample Labs",
+        "companyUniversalName": "sample-labs",
+        "companyLinkedinUrl": "https://www.linkedin.com/company/sample-labs/",
+        "companyId": "1002",
+        "duration": "3 mos",
+        "description": "",
+        "skills": null,
+        "positionId": "p-3",
+        "startDate": { "month": "Jun", "year": 2022, "text": "Jun 2022" },
+        "endDate": { "month": "Aug", "year": 2022, "text": "Aug 2022" },
+        "companyLogo": null,
+        "geoId": "2"
+      }
+    ],
+    "education": [
+      {
+        "schoolName": "Northland Institute of Technology",
+        "description": "",
+        "insights": "",
+        "grade": "",
+        "skills": null,
+        "schoolLinkedinUrl": "https://www.linkedin.com/school/northland-tech/",
+        "schoolId": "2001",
+        "degree": "Bachelor of Science",
+        "fieldOfStudy": "Computer Science",
+        "period": "Feb 2020 - Dec 2023",
+        "startDate": { "month": "Feb", "year": 2020, "text": "Feb 2020" },
+        "endDate": { "month": "Dec", "year": 2023, "text": "Dec 2023" },
+        "schoolLogo": null
+      },
+      {
+        "schoolName": "Exampleville High School",
+        "description": "",
+        "insights": "",
+        "grade": "",
+        "skills": null,
+        "schoolLinkedinUrl": "https://www.linkedin.com/school/exampleville-high/",
+        "schoolId": "2002",
+        "degree": null,
+        "fieldOfStudy": null,
+        "period": "2017 - 2019",
+        "startDate": { "year": 2017, "text": "2017" },
+        "endDate": { "year": 2019, "text": "2019" },
+        "schoolLogo": null
+      }
+    ],
+    "certifications": [],
+    "projects": [],
+    "volunteering": [],
+    "receivedRecommendations": [],
+    "skills": [
+      { "name": "Kubernetes", "positions": ["Platform Engineer at Example Robotics"] },
+      { "name": "TypeScript" },
+      { "name": "Go" }
+    ],
+    "publications": [],
+    "courses": [],
+    "patents": [],
+    "honorsAndAwards": [],
+    "languages": [{ "name": "English", "proficiency": "Native or bilingual proficiency" }],
+    "organizations": [],
+    "causes": [],
+    "featured": null,
+    "composeOptionType": "CONNECT",
+    "moreProfiles": [
+      {
+        "id": "ACoAAFIXTURE0002",
+        "firstName": "Other",
+        "lastName": "Person",
+        "position": "Engineer",
+        "publicIdentifier": "other-person",
+        "linkedinUrl": "https://www.linkedin.com/in/other-person"
+      }
+    ],
+    "sectionTotals": { "experience": 3, "education": 2, "skills": 3 },
+    "connectedApps": [],
+    "givenRecommendations": [],
+    "interests": [],
+    "originalQuery": { "query": "https://www.linkedin.com/in/avery-quill" }
+  }
+]
