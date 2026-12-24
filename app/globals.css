@@ -1,26 +1,90 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #efe9f4;
+  --surface: #ffffff;
+  --band: #efe9f4;
+  --ink: #331a3d;
+  --muted: #5c4a66;
+  --line: #d9cfe2;
+  --field: #ffffff;
+  --field-border: #7f6a91;
+  --field-ink: #331a3d;
+  --field-placeholder: #6e5d7a;
+  --accent: #ebb874;
+  --accent-hover: #e0a557;
+  --accent-ink: #2b1533;
+  --solid: #331a3d;
+  --solid-ink: #ffffff;
+  --bar: #c9b6d8;
+  --bar-ink: #331a3d;
+  --chip: #c9b6d8;
+  --danger: #a3123a;
+  --focus: #7a3fb0;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #361a40;
+  --surface: #24112b;
+  --band: #361a40;
+  --ink: #ffffff;
+  --muted: #d8cbe0;
+  --line: #5e4569;
+  --field: #ffffff;
+  --field-border: #ffffff;
+  --field-ink: #331a3d;
+  --field-placeholder: #6e5d7a;
+  --accent: #f5b366;
+  --accent-hover: #f8c58a;
+  --accent-ink: #2b1533;
+  --solid: #ffffff;
+  --solid-ink: #331a3d;
+  --bar: #c9b6d8;
+  --bar-ink: #331a3d;
+  --chip: #c9b6d8;
+  --danger: #ffb4c6;
+  --focus: #f5b366;
+  color-scheme: dark;
 }
 
 @theme inline {
   --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-band: var(--band);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-field: var(--field);
+  --color-field-border: var(--field-border);
+  --color-field-ink: var(--field-ink);
+  --color-field-placeholder: var(--field-placeholder);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-ink: var(--accent-ink);
+  --color-solid: var(--solid);
+  --color-solid-ink: var(--solid-ink);
+  --color-bar: var(--bar);
+  --color-bar-ink: var(--bar-ink);
+  --color-chip: var(--chip);
+  --color-danger: var(--danger);
+  --color-focus: var(--focus);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+html {
+  scroll-padding-top: 1rem;
 }
