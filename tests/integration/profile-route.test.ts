@@ -115,4 +115,15 @@ describe("GET /api/profile", () => {
     respond("<html>not json</html>");
     await expectError(await callRoute(PROFILE_URL), 502, "invalid_response");
   });
+
+  it.each([
+    ["test-not-found", 404, "not_found"],
+    ["test-timeout", 504, "timeout"],
+    ["test-quota", 503, "quota_exceeded"],
+    ["test-error", 502, "source_error"],
+  ])("returns the fixture error for %s", async (slug, status, code) => {
+    vi.stubEnv("PROFILE_PROVIDER", "fixture");
+    await expectError(await callRoute(`https://www.linkedin.com/in/${slug}`), status, code);
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
 });

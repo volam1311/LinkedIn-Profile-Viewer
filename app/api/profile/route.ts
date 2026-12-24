@@ -1,41 +1,10 @@
-import { parseLinkedInUrl, type ParseResult } from "../../../lib/linkedin-url";
+import { parseLinkedInUrl } from "../../../lib/linkedin-url";
+import { INVALID_URL_MESSAGES } from "../../../lib/linkedin-url-messages";
+import { PROVIDER_ERRORS } from "../../../lib/profile-error-messages";
 import { getProvider } from "../../../lib/providers";
-import { ProviderError, type ProviderErrorCode } from "../../../lib/providers/types";
+import { ProviderError } from "../../../lib/providers/types";
 
 export const maxDuration = 60;
-
-type InvalidReason = Extract<ParseResult, { ok: false }>["reason"];
-
-const INVALID_URL_MESSAGES: Record<InvalidReason, string> = {
-  empty: "Paste a LinkedIn profile URL, like https://www.linkedin.com/in/username.",
-  invalid_url: "That doesn't look like a valid URL. Check it and try again.",
-  not_linkedin: "That isn't a LinkedIn link. Paste a URL from linkedin.com.",
-  not_profile:
-    "That LinkedIn link isn't a profile. Profile URLs look like https://www.linkedin.com/in/username.",
-};
-
-const PROVIDER_ERRORS: Record<ProviderErrorCode, { status: number; message: string }> = {
-  not_found: {
-    status: 404,
-    message: "We couldn't find that LinkedIn profile. Check the URL, or the profile may be private.",
-  },
-  quota_exceeded: {
-    status: 503,
-    message: "The profile service is busy right now. Please try again later.",
-  },
-  timeout: {
-    status: 504,
-    message: "Loading the profile took too long. Please try again.",
-  },
-  source_error: {
-    status: 502,
-    message: "We couldn't load the profile right now. Please try again.",
-  },
-  invalid_response: {
-    status: 502,
-    message: "We got an unexpected reply while loading the profile. Please try again.",
-  },
-};
 
 function errorResponse(status: number, code: string, message: string): Response {
   return Response.json({ error: { code, message } }, { status });
